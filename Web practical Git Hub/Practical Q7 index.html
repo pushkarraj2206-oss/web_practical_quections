@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced CSS Styling</title>
+    <style>
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url('https://via.placeholder.com/1200x600');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        
+        .container {
+            width: 80%;
+            margin: 50px auto; 
+            padding: 20px; 
+            border: 5px solid #2c3e50; 
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px; 
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #34495e;
+            margin-bottom: 15px; 
+        }
+
+        .box {
+            width: 100%;
+            padding: 15px; 
+            margin-bottom: 15px; 
+            border: 2px dashed #e74c3c;
+            background-color: #f9e79f;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Advanced CSS Styling Example</h1>
+        <p>This container demonstrates the CSS Box Model, including padding, border, and margin. Notice how the content, padding, border, and margin all affect the layout.</p>
+
+        <div class="box">
+            This is a box with padding, margin, and a dashed border. You can also change background colors or images for each box.
+        </div>
+
+        <div class="box" style="background-color: #aed6f1; border: 3px solid #3498db;">
+            Another box demonstrating inline styling overriding internal CSS. Margins and padding remain consistent.
+        </div>
+
+        <p>The background of the page uses an image, set to cover the viewport and stay fixed while scrolling. The container has a semi-transparent background for readability.</p>
+    </div>
+
+</body>
+</html>

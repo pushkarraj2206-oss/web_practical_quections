@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Demo</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+    
+        #header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        
+        .highlight {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+
+        
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            padding: 5px 10px;
+            display: inline-block;
+        }
+
+        nav ul li a:hover {
+            background-color: #34495e;
+            border-radius: 5px;
+        }
+
+        
+        h2, p {
+            margin: 15px 0;
+        }
+
+        
+        nav {
+            background-color: #2980b9;
+            padding: 10px 20px;
+        }
+
+        nav ul {
+            list-style: none;
+        }
+
+        nav ul li {
+            display: inline;
+            margin-right: 10px;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <header id="header">
+        <h1>CSS Selectors Demonstration</h1>
+    </header>
+
+    
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        
+        <h2>Welcome to Our Page</h2>
+        <p>This paragraph shows group selectors in action.</p>
+
+        
+        <p class="highlight">This paragraph is highlighted using a class selector.</p>
+
+        <div>
+            
+            <p>Inside a div, <span class="highlight">highlighted text</span> shows class combined with descendant.</p>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 CSS Selectors Demo | All Rights Reserved
+    </footer>
+
+</body>
+</html>

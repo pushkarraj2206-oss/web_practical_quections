@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Validation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            padding: 20px;
+        }
+        form {
+            background: white;
+            padding: 20px;
+            width: 300px;
+            border-radius: 8px;
+        }
+        input {
+            width: 95%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+        button {
+            padding: 8px 12px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Enter Name" oninput="checkName()">
+    <input type="email" id="email" placeholder="Enter Email">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button type="submit">Submit</button>
+</form>
+
+<script>
+    function checkName() {
+        let name = document.getElementById("name").value;
+        if (name.length < 3) {
+            alert("Name must be at least 3 characters");
+        }
+    }
+
+    function validateForm() {
+        let name = document.getElementById("name").value;
+        let email = document.getElementById("email").value;
+        let password = document.getElementById("password").value;
+
+        if (name === "") {
+            alert("Name is required");
+            return false;
+        }
+
+        if (email === "") {
+            alert("Email is required");
+            return false;
+        }
+
+        if (password.length < 6) {
+            alert("Password must be at least 6 characters");
+            return false;
+        }
+
+        alert("Form submitted successfully!");
+        return true;
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Create & Manipulate</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f4f4f4;
+        }
+        button {
+            padding: 8px 12px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        ul {
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>DOM Element Manipulation</h2>
+
+<button onclick="addItem()">Add Item</button>
+<button onclick="removeItem()">Remove Last Item</button>
+<button onclick="modifyItem()">Modify First Item</button>
+
+<ul id="list">
+    <li>Item 1</li>
+</ul>
+
+<script>
+    function addItem() {
+        let li = document.createElement("li");
+        li.innerText = "New Item";
+        document.getElementById("list").appendChild(li);
+    }
+
+    function removeItem() {
+        let list = document.getElementById("list");
+        if (list.children.length > 0) {
+            list.removeChild(list.lastElementChild);
+        }
+    }
+
+    function modifyItem() {
+        let list = document.getElementById("list");
+        if (list.children.length > 0) {
+            list.firstElementChild.innerText = "Modified Item";
+        }
+    }
+</script>
+
+</body>
+</html>

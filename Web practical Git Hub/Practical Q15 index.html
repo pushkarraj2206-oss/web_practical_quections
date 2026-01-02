@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Manipulation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f4f4f4;
+        }
+        button {
+            padding: 8px 12px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        div {
+            background: white;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h2 id="heading">DOM Manipulation Example</h2>
+<p class="text">This is a paragraph.</p>
+
+<button onclick="changeById()">Change by ID</button>
+<button onclick="changeByQuery()">Change by Query</button>
+
+<div id="output">Output will appear here</div>
+
+<script>
+    function changeById() {
+        document.getElementById("heading").innerHTML =
+            "Changed using getElementById()";
+    }
+
+    function changeByQuery() {
+        document.querySelector(".text").innerHTML =
+            "Changed using querySelector()";
+        document.querySelector("#output").innerHTML =
+            "Content updated using innerHTML";
+    }
+</script>
+
+</body>
+</html>

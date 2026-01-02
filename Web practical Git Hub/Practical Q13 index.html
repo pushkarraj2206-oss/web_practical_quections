@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Functions and Scope</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f4f4f4;
+        }
+        button {
+            padding: 8px 12px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        pre {
+            background: #fff;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>User-Defined Functions & Scope</h2>
+
+<button onclick="showFunction()">Function Demo</button>
+<button onclick="scopeDemo()">Scope Demo</button>
+
+<pre id="output"></pre>
+
+<script>
+    function showFunction() {
+        let result = addNumbers(5, 3);
+        document.getElementById("output").innerText =
+            "Sum using user-defined function: " + result;
+    }
+
+    function addNumbers(a, b) {
+        return a + b;
+    }
+
+    function scopeDemo() {
+        var x = 10;
+        let y = 20;
+        const z = 30;
+
+        if (true) {
+            var x = 100;
+            let y = 200;
+            const z = 300;
+
+            document.getElementById("output").innerText =
+                "Inside Block:\n" +
+                "var x = " + x + "\n" +
+                "let y = " + y + "\n" +
+                "const z = " + z;
+        }
+
+        document.getElementById("output").innerText +=
+            "\n\nOutside Block:\n" +
+            "var x = " + x + "\n" +
+            "let y = " + y + "\n" +
+            "const z = " + z;
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Conditionals and Loops</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        button {
+            padding: 8px 12px;
+            margin: 5px 0;
+            cursor: pointer;
+        }
+        pre {
+            background: #fff;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>JavaScript Conditional Statements</h2>
+<button onclick="checkNumber()">Check Number</button>
+<button onclick="checkDay()">Check Day</button>
+
+<h2>JavaScript Looping Statements</h2>
+<button onclick="forLoop()">For Loop</button>
+<button onclick="whileLoop()">While Loop</button>
+<button onclick="doWhileLoop()">Do-While Loop</button>
+
+<pre id="output"></pre>
+
+<script>
+    function checkNumber() {
+        let num = 10;
+        let result;
+
+        if (num > 0) {
+            result = "Number is Positive";
+        } else if (num < 0) {
+            result = "Number is Negative";
+        } else {
+            result = "Number is Zero";
+        }
+
+        document.getElementById("output").innerText = result;
+    }
+
+    function checkDay() {
+        let day = 3;
+        let result;
+
+        switch (day) {
+            case 1: result = "Monday"; break;
+            case 2: result = "Tuesday"; break;
+            case 3: result = "Wednesday"; break;
+            case 4: result = "Thursday"; break;
+            case 5: result = "Friday"; break;
+            default: result = "Invalid Day";
+        }
+
+        document.getElementById("output").innerText = result;
+    }
+
+    function forLoop() {
+        let text = "For Loop Output:\n";
+        for (let i = 1; i <= 5; i++) {
+            text += i + "\n";
+        }
+        document.getElementById("output").innerText = text;
+    }
+
+    function whileLoop() {
+        let i = 1;
+        let text = "While Loop Output:\n";
+        while (i <= 5) {
+            text += i + "\n";
+            i++;
+        }
+        document.getElementById("output").innerText = text;
+    }
+
+    function doWhileLoop() {
+        let i = 1;
+        let text = "Do-While Loop Output:\n";
+        do {
+            text += i + "\n";
+            i++;
+        } while (i <= 5);
+
+        document.getElementById("output").innerText = text;
+    }
+</script>
+
+</body>
+</html>

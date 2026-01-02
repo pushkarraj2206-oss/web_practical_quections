@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Page</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+font-size:1rem;
+}
+
+header,footer{
+background:#333;
+color:white;
+text-align:center;
+padding:1rem;
+}
+
+.container{
+padding:1rem;
+}
+
+.box{
+background:#f2f2f2;
+padding:1rem;
+margin-bottom:1rem;
+}
+
+@media (min-width:600px){
+.container{
+display:flex;
+gap:1rem;
+}
+.box{
+flex:1;
+font-size:1.1rem;
+}
+}
+
+@media (min-width:900px){
+body{
+font-size:1.2rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Responsive Web Page</h1>
+</header>
+
+<div class="container">
+<div class="box">HTML Content</div>
+<div class="box">CSS Content</div>
+<div class="box">JavaScript Content</div>
+</div>
+
+<footer>
+<p>© 2025</p>
+</footer>
+
+</body>
+</html>
